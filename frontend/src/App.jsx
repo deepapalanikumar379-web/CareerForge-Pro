@@ -15,7 +15,6 @@ import { ResumeProvider } from "./context/ResumeContext";
 
 
 function App() {
-  console.log("GROQ KEY:", import.meta.env.VITE_GROQ_API_KEY)
   const [currentPage, setCurrentPage] = useState(() => {
     return localStorage.getItem("currentPage") || "home";
   });
@@ -46,9 +45,7 @@ function App() {
   const [isDark, setIsDark] = useState(() => {
     return document.documentElement.classList.contains('dark');
   });
-  const [isPro, setIsPro] = useState(() => {
-    return localStorage.getItem('isPro') === 'true';
-  });
+  const [isPro, setIsPro] = useState(true);
   const [isAuthenticated, setIsAuthenticated] = useState(() => {
     return localStorage.getItem("isAuthenticated") === "true";
   });
