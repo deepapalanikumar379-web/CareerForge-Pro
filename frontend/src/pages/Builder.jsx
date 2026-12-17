@@ -54,15 +54,6 @@ const steps = [
     pro: true,
   },
   {
-    title: "Upgrade to Pro",
-    desc: "Unlock templates & unlimited builds",
-    icon: "⭐",
-    gradient: "from-yellow-500 to-amber-500",
-    bg: "from-yellow-50 to-amber-50 dark:from-yellow-900/20 dark:to-amber-900/20",
-    border: "border-yellow-200 dark:border-yellow-700/50",
-    page: "pricing",
-  },
-  {
     title: "My Dashboard",
     desc: "View and manage saved resumes",
     icon: "🗂️",

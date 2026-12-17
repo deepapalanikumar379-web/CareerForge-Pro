@@ -6,7 +6,6 @@ import Dashboard from "./pages/Dashboard";
 import JDAnalysis from "./pages/JDAnalysis";
 import ATSScore from "./pages/ATSScore";
 import CoverLetter from "./pages/CoverLetter";
-import Pricing from "./pages/Pricing";
 import { Toaster } from "react-hot-toast";
 import React, { useState, useEffect } from "react";
 import CreateAccount from "./pages/CreateAccount";
@@ -94,12 +93,6 @@ function App() {
     }
   };
 
-  const upgradeToPro = () => {
-    setIsPro(true);
-    localStorage.setItem('isPro', 'true');
-    // Simulate payment success - in real app, this would be after actual payment
-    alert('Payment successful! Pro features activated.');
-  };
 
   return (
     <ResumeProvider>
@@ -158,13 +151,6 @@ function App() {
           />
         )}
 
-        {currentPage === "pricing" && (
-          <Pricing
-            setCurrentPage={setCurrentPage}
-            isPro={isPro}
-            upgradeToPro={upgradeToPro}
-          />
-        )}
 
         {currentPage === "dashboard" && (
           <Dashboard

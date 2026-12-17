@@ -185,7 +185,6 @@ function Home({ setCurrentPage, isPro }) {
               { name: "Improve Content", page: "improve-resume" },
               { name: "Check ATS Score", page: "ats-score" },
               { name: "Cover Letter", page: "cover-letter" },
-              { name: "Upgrade Pro", page: "pricing" },
               { name: "Dashboard", page: "dashboard" }
             ].map((step, index) => (
               <motion.div
